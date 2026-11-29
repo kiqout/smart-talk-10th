@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10261b">
+  <meta name="description" content="Die kreative Galerie zum 10-jährigen Jubiläum von Smart Talk. Hier sammeln wir Chamäleons, Kunstwerke, Handgemachtes und Geschichten.">
+  <title>Kreativ-Galerie — Smart Talk 10 Jahre</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" as="image" href="assets/jungle.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="gallery-page">
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Smart Talk — Startseite">
+      <img src="assets/smart-talk-logo-transparent.png" alt="Smart Talk Chamäleon-Logo">
+      <span class="brand-name">Smart<span>Talk</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <a href="index.html#jubilaeum">Jubiläum</a>
+      <a href="index.html#mitmachen">Mitmachen</a>
+      <a href="#galerie">Galerie</a>
+      <a class="nav-cta" href="index.html#beitrag">Deine Idee teilen <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery-hero" aria-labelledby="gallery-title">
+      <div class="gallery-hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> 10 Jahre Smart Talk · Eine gemeinsame Sammlung</div>
+        <h1 id="gallery-title">Kleine Werke.<br><em>Grosse Geschichten.</em></h1>
+        <p>Hier bekommen die kreativen Ideen aus unserer Smart-Talk-Gemeinschaft ihren Platz – vom selbstgemachten Chamäleon bis zur persönlichen Erinnerung.</p>
+        <a class="gallery-scroll" href="#galerie">Die Galerie entdecken <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="galerie">
+      <div class="section-kicker reveal"><span>01</span> DIE KREATIVE JUBILÄUMSGALERIE</div>
+      <div class="gallery-intro reveal">
+        <div>
+          <p class="mini-label">Von euch gestaltet</p>
+          <h2>Ein Chamäleon –<br><em>tausend Ideen.</em></h2>
+          <p>Jeder Beitrag ist anders. Genau das macht diese Sammlung besonders. Die Karten zeigen vorerst, wie die Galerie aussehen wird – echte Einsendungen ergänzen wir, sobald sie vorliegen.</p>
+        </div>
+        <div class="gallery-count"><strong>10</strong> JAHRE SMART TALK</div>
+      </div>
+
+      <div class="gallery-filters reveal" role="group" aria-label="Beiträge nach Kategorie filtern">
+        <button class="gallery-filter" type="button" data-filter="all" aria-pressed="true">Alle Ideen</button>
+        <button class="gallery-filter" type="button" data-filter="art" aria-pressed="false">Kunst & Zeichnung</button>
+        <button class="gallery-filter" type="button" data-filter="handmade" aria-pressed="false">Handgemacht</button>
+        <button class="gallery-filter" type="button" data-filter="story" aria-pressed="false">Geschichten</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <article class="gallery-card reveal" data-category="art">
+          <div class="gallery-art art-paint" aria-hidden="true"><span class="art-mark">✳</span><span class="art-caption">FARBE · FORM · FANTASIE</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>01 / KUNST & ZEICHNUNG</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Gemalt und gezeichnet</h3>
+            <p>Dein Chamäleon auf Papier, Leinwand oder in einer ganz eigenen Technik.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal" data-category="handmade">
+          <div class="gallery-art art-build" aria-hidden="true"><span class="art-mark">✧</span><span class="art-caption">MIT LIEBE GEMACHT</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>02 / BASTELN & BAUEN</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Gebastelt und gebaut</h3>
+            <p>Aus Holz, Draht, Papier oder Fundstücken wird etwas Einzigartiges.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal" data-category="handmade">
+          <div class="gallery-art art-knit" aria-hidden="true"><span class="art-mark">〰</span><span class="art-caption">FADEN FÜR FADEN</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>03 / TEXTIL & HANDARBEIT</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Genäht, gestrickt und gehäkelt</h3>
+            <p>Weiche, bunte und überraschende Chamäleons aus Garn und Stoff.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal" data-category="handmade">
+          <div class="gallery-art art-bake" aria-hidden="true"><span class="art-mark">✿</span><span class="art-caption">SÜSSE JUBILÄUMS-IDEE</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>04 / BACKEN & KREIEREN</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Zum Anbeissen kreativ</h3>
+            <p>Ein Chamäleon zum Essen – gebacken, verziert oder kunstvoll dekoriert.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal" data-category="art">
+          <div class="gallery-art art-photo" aria-hidden="true"><span class="art-mark">◈</span><span class="art-caption">DEIN BLICK AUF SMART TALK</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>05 / FOTOS & MOMENTE</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Festgehaltene Momente</h3>
+            <p>Ein Foto deines Werks oder ein Bild, das eine Erinnerung lebendig macht.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal" data-category="story">
+          <div class="gallery-art art-story" aria-hidden="true"><span class="art-mark">“</span><span class="art-caption">WORTE, DIE BLEIBEN</span></div>
+          <div class="gallery-card-copy">
+            <div class="gallery-card-meta"><span>06 / GESCHICHTEN & GRÜSSE</span><span class="gallery-placeholder">PLATZHALTER</span></div>
+            <h3>Deine Worte und Erinnerungen</h3>
+            <p>Eine kleine Geschichte, ein Hobby, ein persönlicher Gruss oder ein Dank.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-bottom-note reveal"><span aria-hidden="true">✳</span><div><strong>Diese Galerie ist noch im Aufbau.</strong> Die Beispielkarten sind Platzhalter und werden später durch echte Beiträge der Teilnehmenden ersetzt.</div></div>
+    </section>
+
+    <section class="gallery-cta section">
+      <div class="closing-content reveal">
+        <p class="mini-label">Deine Idee gehört hierher</p>
+        <h2>Der nächste Platz<br>ist vielleicht <em>deiner.</em></h2>
+        <p>Gestalte ein Chamäleon, teile eine Erinnerung oder erzähle uns etwas über dich. Wir freuen uns auf deinen Beitrag.</p>
+        <a class="nav-cta" href="index.html#beitrag">So kannst du mitmachen <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer gallery-footer">
+    <a class="footer-brand" href="index.html">Smart<span>Talk</span></a>
+    <span>10 Jahre gemeinsam gewachsen.</span>
+    <a href="#top" class="back-top">Zurück nach oben ↑</a>
+  </footer>
+
+  <div class="chameleon-peek" aria-hidden="true"><img src="assets/chameleon.png" alt=""></div>
+</body>
+</html>
