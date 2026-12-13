@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10261b">
-  <meta name="description" content="Smart Talk feiert 10 Jahre. Eine gemeinsame Jubiläumszeitung voller Chamäleons, Erinnerungen und Geschichten.">
+  <meta name="description" content="Smart Talk feiert 10 Jahre: eine gemeinsame Erinnerung mit Chamäleon-Kreationen, Handwerk, Rezepten und Geschichten.">
   <title>Smart Talk — 10 Jahre gemeinsam gewachsen</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preload" as="image" href="assets/jungle.webp">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="archive-page">
   <div class="backdrop" aria-hidden="true"></div>
   <div class="ambient ambient-one" aria-hidden="true"></div>
   <div class="ambient ambient-two" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Smart Talk — Startseite">
+    <a class="brand" href="#top" aria-label="Smart Talk — nach oben">
       <img src="assets/smart-talk-logo-transparent.png" alt="Smart Talk Chamäleon-Logo">
       <span class="brand-name">Smart<span>Talk</span></span>
     </a>
@@ -28,21 +28,21 @@
 
     <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
       <a href="#jubilaeum">Jubiläum</a>
-      <a href="#mitmachen">Mitmachen</a>
-      <a href="#geschenk">Das Geschenk</a>
-      <a href="gifts.html">Kreativ-Galerie</a>
-      <a class="nav-cta" href="#beitrag">Deine Idee teilen <span aria-hidden="true">↗</span></a>
+      <a href="#galerie">Galerie</a>
+      <a href="#menschen">Die Menschen</a>
+      <a class="nav-cta" href="#galerie">Galerie entdecken <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-mascot" aria-hidden="true"><img src="assets/chameleon.png" alt=""></div>
       <div class="hero-content">
         <div class="eyebrow"><span class="eyebrow-dot"></span> Ein Jahrzehnt voller Begegnungen</div>
         <h1 id="hero-title">10 Jahre<br><em>Smart Talk.</em></h1>
         <p class="hero-copy">Gemeinsam gewachsen. Gemeinsam erzählt.<br>Und noch lange nicht fertig.</p>
-        <a class="round-link" href="#jubilaeum">
-          <span>Entdecke unsere Jubiläumsgeschichte</span>
+        <a class="round-link" href="#galerie">
+          <span>Entdecke unsere Jubiläumsgalerie</span>
           <span class="round-arrow" aria-hidden="true">↓</span>
         </a>
       </div>
@@ -51,7 +51,7 @@
         <span>10 JAHRE<br>SMART TALK</span>
         <span class="note-line"></span>
       </div>
-      <div class="hero-bottom-label"><span>WACHSEN · LERNEN · ZUSAMMENHALTEN</span><span>01 / 10</span></div>
+      <div class="hero-bottom-label"><span>WACHSEN · LERNEN · ZUSAMMENHALTEN</span><span>10 JAHRE</span></div>
     </section>
 
     <section class="intro section" id="jubilaeum">
@@ -64,7 +64,7 @@
         <div class="intro-text reveal">
           <p class="lead">Smart Talk feiert 10 Jahre – und das ist vor allem ein Grund, Danke zu sagen.</p>
           <p>Danke für die Menschen, die diese Schule geprägt haben. Für all die kleinen und grossen Momente, fürs Lernen, Lachen und Zusammenwachsen.</p>
-          <p>Zum Jubiläum entsteht eine besondere Zeitung: gestaltet von aktuellen und ehemaligen Gruppen, mit euren Chamäleons, Erinnerungen und persönlichen Geschichten.</p>
+          <p>Die Chamäleons in dieser Galerie erinnern an die Vielfalt, Kreativität und Gemeinschaft, die Smart Talk ausmachen.</p>
           <div class="signature"><span class="signature-mark">S</span><span>Eine gemeinsame Erinnerung<br><strong>von uns allen.</strong></span></div>
         </div>
       </div>
@@ -75,117 +75,152 @@
       </div>
     </section>
 
-    <section class="contribute section" id="mitmachen">
-      <div class="section-kicker reveal"><span>02</span> DEINE IDEE IST GEFRAGT</div>
-      <div class="section-heading reveal">
-        <p class="mini-label">Kreativität kennt keine Regeln</p>
-        <h2>Mach das Chamäleon<br>zu <em>deinem.</em></h2>
-        <p class="heading-description">Ob gross oder klein, bunt oder schlicht – wir freuen uns auf jede Idee. Mitmachen kann, wer Lust hat. Und wer diesmal lieber zuschaut, ist genauso willkommen.</p>
+    <section class="archive-gallery section" id="galerie">
+      <div class="section-kicker reveal"><span>02</span> DIE JUBILÄUMSGALERIE</div>
+      <div class="archive-heading reveal">
+        <div>
+          <p class="mini-label">Kleine Werke. Grosse Freude.</p>
+          <h2>Mit Liebe<br><em>geschaffen.</em></h2>
+        </div>
+        <p>Gemalt, genäht, gebacken und mit viel Fantasie gestaltet: Entdecke die kreativen Beiträge zum Jubiläum.</p>
       </div>
 
-      <div class="idea-grid">
-        <article class="idea-card idea-card-large reveal">
-          <div class="idea-number">01 / GESTALTEN</div>
-          <div class="idea-visual art-visual" aria-hidden="true">
-            <span class="paint paint-a"></span><span class="paint paint-b"></span><span class="paint paint-c"></span>
-            <span class="visual-chameleon">✳</span>
-          </div>
-          <div class="idea-card-copy">
-            <h3>Ein Chamäleon kreieren</h3>
-            <p>Male, bastle, nähe, backe, stricke, sticke oder baue eins aus Holz oder Draht. Deiner Fantasie sind keine Grenzen gesetzt.</p>
-          </div>
+      <div class="archive-filters reveal" role="group" aria-label="Galerie nach Kategorie filtern">
+        <button class="archive-filter" type="button" data-filter="all" aria-pressed="true">Alle Werke</button>
+        <button class="archive-filter" type="button" data-filter="kunst" aria-pressed="false">Kunst & Handwerk</button>
+        <button class="archive-filter" type="button" data-filter="kulinarisch" aria-pressed="false">Zum Anbeissen</button>
+        <button class="archive-filter" type="button" data-filter="anleitung" aria-pressed="false">Rezepte & Vorlagen</button>
+        <button class="archive-filter" type="button" data-filter="video" aria-pressed="false">Videos</button>
+      </div>
+      <p class="archive-results" id="archive-results" aria-live="polite">12 Beiträge</p>
+
+      <div class="archive-grid" id="archive-grid">
+        <article class="archive-card reveal" data-category="kunst">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/01.webp" data-caption="Eine Jubiläumsuhr — Anna Osman, kreative Kunsthandwerkerin" aria-label="Bild vergrössern: Eine Jubiläumsuhr von Anna Osman">
+            <img src="assets/gallery/01.webp" alt="Anna Osman hält eine Jubiläumsuhr mit Chamäleon-Motiv" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">KUNST & HANDWERK</span><h3>Eine Uhr zum Jubiläum</h3><p>Anna Osman · kreative Kunsthandwerkerin</p></div>
         </article>
-        <article class="idea-card reveal">
-          <div class="idea-number">02 / ERZÄHLEN</div>
-          <div class="idea-visual story-visual" aria-hidden="true">
-            <div class="paper-card"><span class="paper-sun"></span><span class="paper-lines"></span><span class="paper-lines short"></span><span class="paper-leaf">❧</span></div>
-          </div>
-          <div class="idea-card-copy">
-            <h3>Deine Geschichte teilen</h3>
-            <p>Schick einen kurzen Vorstellungstext, erzähl von deinem Hobby oder teile eine kleine Geschichte oder einen Dank an Smart Talk. Ein Portraitfoto ist optional.</p>
-          </div>
+
+        <article class="archive-card reveal" data-category="video">
+          <div class="archive-video-wrap"><button class="archive-video-button" type="button" data-video="assets/video/16.mp4" data-video-title="Das Uhr-Geschenk" aria-label="Video öffnen: Das Uhr-Geschenk — mit Ton im Vollbild ansehen"><video class="archive-video-preview" muted loop playsinline preload="none" poster="assets/video-preview-16.webp" aria-hidden="true"><source src="assets/video/16.mp4" type="video/mp4"></video><span class="archive-video-label">VIDEO · KLICK FÜR TON</span><span class="archive-video-action">Im Vollbild ansehen ↗</span></button></div>
+          <div class="archive-card-copy"><span class="archive-card-type">KUNST & HANDWERK</span><h3>Das Uhr-Geschenk</h3><p>Ein Blick auf das Geschenk von Anna Osman.</p></div>
         </article>
-        <article class="idea-card reveal">
-          <div class="idea-number">03 / UNTERSTÜTZEN</div>
-          <div class="idea-visual gift-visual" aria-hidden="true">
-            <div class="gift-box"><span></span><i></i></div><span class="gift-spark spark-a">✦</span><span class="gift-spark spark-b">✧</span>
-          </div>
-          <div class="idea-card-copy">
-            <h3>Das Geschenk mittragen</h3>
-            <p>Auch ein kleiner freiwilliger Beitrag von 1–5 Franken hilft. Wer keine Idee hat, kann das Geschenkprojekt einfach finanziell unterstützen.</p>
-          </div>
+
+        <article class="archive-card reveal" data-category="kulinarisch">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/02.webp" data-caption="Chamäleon-Brot — Lucia Christello" aria-label="Bild vergrössern: Chamäleon-Brot von Lucia Christello">
+            <img src="assets/gallery/02.webp" alt="Selbstgebackenes Brot in Form eines Chamäleons" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">ZUM ANBEISSEN</span><h3>Brot mit Chamäleon-Charakter</h3><p>Lucia Christello</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="kunst">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/03.webp" data-caption="Ein buntes Chamäleon — Iana Arici" aria-label="Bild vergrössern: Buntes Chamäleon von Iana Arici">
+            <img src="assets/gallery/03.webp" alt="Bunt ausgemaltes Chamäleon mit vielen Farben und Mustern" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">KUNST & HANDWERK</span><h3>Ein Chamäleon in vielen Farben</h3><p>Iana Arici</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="kunst">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/04.webp" data-caption="Ein genähtes Chamäleon — Oleksandra Baimukhamedova" aria-label="Bild vergrössern: Genähtes Chamäleon von Oleksandra Baimukhamedova">
+            <img src="assets/gallery/04.webp" alt="Grünes genähtes Chamäleon aus Stoff" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">KUNST & HANDWERK</span><h3>Mit Nadel und Faden</h3><p>Oleksandra Baimukhamedova · Näherin</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="kunst">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/09.webp" data-caption="Drei Jubiläumskreationen aus dem Jubiläum" aria-label="Bild vergrössern: Drei Jubiläumskreationen">
+            <img src="assets/gallery/09.webp" alt="Jubiläumsübersicht mit drei besonderen Chamäleon-Kreationen" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">JUBILÄUMSMOMENT</span><h3>Drei Jubiläumskreationen</h3><p>Ein kleiner Rückblick auf kreative Beiträge zum Jubiläum.</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="kulinarisch">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/12.webp" data-caption="Chamäleon-Kuchen — Olga Pahor, Spezialbäckerin" aria-label="Bild vergrössern: Chamäleon-Kuchen von Olga Pahor">
+            <img src="assets/gallery/12.webp" alt="Kuchen mit einem grünen Chamäleon-Motiv" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">ZUM ANBEISSEN</span><h3>Ein Kuchen mit Charakter</h3><p>Olga Pahor · Spezialbäckerin</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="video">
+          <div class="archive-video-wrap"><button class="archive-video-button" type="button" data-video="assets/video/17.mp4" data-video-title="Ein Chamäleon-Kuchen entsteht" aria-label="Video öffnen: Ein Chamäleon-Kuchen entsteht — mit Ton im Vollbild ansehen"><video class="archive-video-preview" muted loop playsinline preload="none" poster="assets/video-preview-17.webp" aria-hidden="true"><source src="assets/video/17.mp4" type="video/mp4"></video><span class="archive-video-label">VIDEO · KLICK FÜR TON</span><span class="archive-video-action">Im Vollbild ansehen ↗</span></button></div>
+          <div class="archive-card-copy"><span class="archive-card-type">ZUM ANBEISSEN</span><h3>Ein Chamäleon-Kuchen entsteht</h3><p>Video von Olga Pahor</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="anleitung">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/14.webp" data-caption="Chamäleon-Brot: Rezept — Lucia Christello" aria-label="Bild vergrössern: Rezept für Chamäleon-Brot von Lucia Christello">
+            <img src="assets/gallery/14.webp" alt="Bilderfolge mit den Schritten zur Zubereitung von Chamäleon-Brot" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">REZEPT</span><h3>Chamäleon-Brot: das Rezept</h3><p>Lucia Christello</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="video">
+          <div class="archive-video-wrap"><button class="archive-video-button" type="button" data-video="assets/video/20.mp4" data-video-title="Chamäleon-Brot backen" aria-label="Video öffnen: Chamäleon-Brot backen — mit Ton im Vollbild ansehen"><video class="archive-video-preview" muted loop playsinline preload="none" poster="assets/video-preview-20.webp" aria-hidden="true"><source src="assets/video/20.mp4" type="video/mp4"></video><span class="archive-video-label">VIDEO · KLICK FÜR TON</span><span class="archive-video-action">Im Vollbild ansehen ↗</span></button></div>
+          <div class="archive-card-copy"><span class="archive-card-type">REZEPT & BACKEN</span><h3>Chamäleon-Brot backen</h3><p>Video von Lucia Christello</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="anleitung">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/15.webp" data-caption="Chamäleon-Schnittmuster — Oleksandra Baimukhamedova" aria-label="Bild vergrössern: Chamäleon-Schnittmuster von Oleksandra Baimukhamedova">
+            <img src="assets/gallery/15.webp" alt="Schnittmuster mit Vorlagen und Beispielen für genähte Chamäleons" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">VORLAGE</span><h3>Ein Chamäleon zum Nachnähen</h3><p>Schnittmuster von Oleksandra Baimukhamedova</p></div>
+        </article>
+
+        <article class="archive-card reveal" data-category="kulinarisch">
+          <button class="archive-image-button" type="button" data-full="assets/gallery/18.webp" data-caption="Chamäleon-Keks — Aynur Elikücük" aria-label="Bild vergrössern: Chamäleon-Keks von Aynur Elikücük">
+            <img src="assets/gallery/18.webp" alt="Mit Glasur dekorierter Chamäleon-Keks" loading="lazy">
+          </button>
+          <div class="archive-card-copy"><span class="archive-card-type">ZUM ANBEISSEN</span><h3>Ein süsser Chamäleon-Gruss</h3><p>Keks von Aynur Elikücük</p></div>
         </article>
       </div>
     </section>
 
-    <section class="how section" id="beitrag">
-      <div class="how-panel reveal">
-        <div class="how-copy">
-          <div class="section-kicker"><span>03</span> SO BIST DU DABEI</div>
-          <p class="mini-label">Ein Foto. Ein paar Worte. Eine Erinnerung.</p>
-          <h2>Dein Beitrag<br>gehört <em>dazu.</em></h2>
-          <p>Fotografiere dein Chamäleon und schicke es zusammen mit deinem Namen und der Information, seit wann du die Smart Talk Schule besuchst.</p>
-          <p>Du kannst gerne auch einen kurzen Text, eine kleine Geschichte, dein Hobby oder einen Dank ergänzen.</p>
-          <div class="deadline"><span class="deadline-icon">✳</span><span><small>EINSENDESCHLUSS</small><strong>Bis Ende November</strong></span></div>
-        </div>
-        <div class="checklist-card">
-          <div class="checklist-top"><span>DEINE KLEINE CHECKLISTE</span><span class="checklist-stamp">ST / 10</span></div>
-          <ul>
-            <li><span class="check-icon">✓</span> Foto deines Chamäleons</li>
-            <li><span class="check-icon">✓</span> Dein Name</li>
-            <li><span class="check-icon">✓</span> Seit wann du Smart Talk besuchst</li>
-            <li><span class="check-icon optional">+</span> Optional: Text oder Portraitfoto</li>
-          </ul>
-          <button class="copy-button" type="button" id="copy-checklist"><span>Checkliste kopieren</span><span aria-hidden="true">↗</span></button>
-          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
-        </div>
+    <section class="archive-people section" id="menschen">
+      <div class="section-kicker reveal"><span>03</span> DIE MENSCHEN HINTER DEN IDEEN</div>
+      <div class="archive-heading people-heading reveal">
+        <div><p class="mini-label">Kreativität verbindet</p><h2>Viele Hände.<br><em>Ein Jubiläum.</em></h2></div>
+        <p>Hinter jedem Beitrag stehen Menschen mit eigenen Talenten, Ideen und Geschichten. Hier sind einige der Gesichter aus unserer Sammlung.</p>
       </div>
-      <p class="submission-note reveal">Schicke Foto und Angaben bis Ende November an die Person, die dich zum Jubiläumsprojekt eingeladen hat.</p>
-    </section>
-
-    <section class="gift section" id="geschenk">
-      <div class="section-kicker reveal"><span>04</span> MEHR ALS EINE ZEITUNG</div>
-      <div class="gift-grid">
-        <div class="gift-heading reveal">
-          <p class="mini-label">Ein Geschenk voller Leben</p>
-          <h2>Eine Geschichte,<br>die <em>weiterwächst.</em></h2>
-          <p>Neben der Jubiläumszeitung entsteht eine eigene Chamäleon-Geschichte, die als Buch verschenkt wird.</p>
-        </div>
-        <div class="gift-details reveal">
-          <div class="gift-detail-item">
-            <span class="detail-icon">▤</span>
-            <div><h3>Die Jubiläumszeitung</h3><p>Eure Chamäleons, Fotos und persönlichen Beiträge werden Teil einer gemeinsamen Erinnerung.</p></div>
-          </div>
-          <div class="gift-detail-item">
-            <span class="detail-icon">✎</span>
-            <div><h3>Eine Chamäleon-Geschichte</h3><p>Eine eigens erfundene Geschichte wird als Buch gestaltet und dem Jubiläumsgeschenk beigelegt.</p></div>
-          </div>
-          <div class="gift-detail-item">
-            <span class="detail-icon">◷</span>
-            <div><h3>Kunst zum Erinnern</h3><p>Die Künstlerin Anna Osman gestaltet zusätzlich eine Uhr mit Chamäleon und ein Plakat.</p></div>
-          </div>
-        </div>
+      <div class="people-grid">
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/05.webp" data-caption="Familie Olga Pahor" aria-label="Bild vergrössern: Familie Olga Pahor"><img src="assets/gallery/05.webp" alt="Familie Olga Pahor" loading="lazy"></button><div><h3>Familie Olga Pahor</h3><p>Gemeinsam rund um die Jubiläumskreation.</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/06.webp" data-caption="Halyna Kyan — Dichterin" aria-label="Bild vergrössern: Halyna Kyan"><img src="assets/gallery/06.webp" alt="Porträt von Halyna Kyan" loading="lazy"></button><div><h3>Halyna Kyan</h3><p>Dichterin</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/07.webp" data-caption="Lucia Christello" aria-label="Bild vergrössern: Lucia Christello"><img src="assets/gallery/07.webp" alt="Porträt von Lucia Christello" loading="lazy"></button><div><h3>Lucia Christello</h3><p>Brot-Rezept und Backvideo</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/08.webp" data-caption="Oleksandra Baimukhamedova — Näherin mit ihrem Chamäleon" aria-label="Bild vergrössern: Oleksandra Baimukhamedova"><img src="assets/gallery/08.webp" alt="Oleksandra Baimukhamedova mit ihrem grünen Chamäleon" loading="lazy"></button><div><h3>Oleksandra Baimukhamedova</h3><p>Näherin mit ihrem Chamäleon</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/11.webp" data-caption="Oleksandr Shetsov — Maler" aria-label="Bild vergrössern: Oleksandr Shetsov, Maler"><img src="assets/gallery/11.webp" alt="Oleksandr Shetsov mit Filmklappe" loading="lazy"></button><div><h3>Oleksandr Shetsov</h3><p>Maler</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/13.webp" data-caption="Iana Arici — Autorin für Texte und Geschichten" aria-label="Bild vergrössern: Iana Arici"><img src="assets/gallery/13.webp" alt="Porträt von Iana Arici" loading="lazy"></button><div><h3>Iana Arici</h3><p>Autorin für Texte und Geschichten</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/19.webp" data-caption="Aynur Elikücük" aria-label="Bild vergrössern: Aynur Elikücük"><img src="assets/gallery/19.webp" alt="Porträt von Aynur Elikücük" loading="lazy"></button><div><h3>Aynur Elikücük</h3><p>Chamäleon-Keks</p></div></article>
+        <article class="person-card reveal"><button class="person-image-button" type="button" data-full="assets/gallery/mykhailo.webp" data-caption="Mykhailo — Website-Kreator" aria-label="Bild vergrössern: Mykhailo, Website-Kreator"><img src="assets/gallery/mykhailo.webp" alt="Porträt von Mykhailo" loading="lazy"></button><div><h3>Mykhailo</h3><p>Website-Kreator</p></div></article>
       </div>
-      <a class="gallery-invite reveal" href="gifts.html"><span class="gallery-invite-mark">✳</span><span><small>NEU ENTDECKEN</small><strong>Zur Kreativ-Galerie der Teilnehmerinnen und Teilnehmer</strong><em>Alle kreativen Beiträge ansehen ↗</em></span><span class="gallery-invite-arrow">↗</span></a>
-      <div class="handover reveal"><span class="handover-date">08 <small>JAN</small></span><div><small>DER BESONDERE MOMENT</small><strong>Übergabe an der Weihnachts- / Neujahrsfeier</strong></div><span class="handover-arrow">↗</span></div>
     </section>
 
     <section class="closing section">
       <div class="closing-content reveal">
-        <img src="assets/smart-talk-logo-transparent.png" alt="Smart Talk Logo" class="closing-logo">
+        <img src="assets/smart-talk-logo-transparent.png" alt="Smart Talk Logo" class="closing-logo" loading="lazy">
         <p class="mini-label">10 Jahre Smart Talk</p>
         <h2>Danke, dass du<br>Teil der <em>Geschichte</em> bist.</h2>
-        <a href="#beitrag" class="closing-link">Deinen Beitrag vorbereiten <span>↗</span></a>
+        <a href="#galerie" class="closing-link">Zur Jubiläumsgalerie <span>↗</span></a>
       </div>
       <div class="closing-watermark" aria-hidden="true">10</div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer archive-footer">
     <a class="footer-brand" href="#top">Smart<span>Talk</span></a>
     <span>10 Jahre gemeinsam gewachsen.</span>
     <a href="#top" class="back-top">Zurück nach oben ↑</a>
   </footer>
+
+  <dialog class="archive-lightbox" id="archive-lightbox" aria-label="Bildansicht">
+    <button class="lightbox-close" type="button" aria-label="Bildansicht schliessen">×</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+  </dialog>
+
+  <dialog class="video-lightbox" id="video-lightbox" aria-label="Videoansicht">
+    <button class="video-lightbox-close" type="button" aria-label="Video schliessen">×</button>
+    <p class="video-lightbox-title" id="video-lightbox-title">Video</p>
+    <video class="video-lightbox-player" id="video-lightbox-player" controls playsinline preload="metadata"></video>
+    <p class="video-lightbox-note">Ton eingeschaltet · Mit Esc oder × schliessen</p>
+  </dialog>
 
   <div class="chameleon-peek" aria-hidden="true"><img src="assets/chameleon.png" alt=""></div>
 </body>
