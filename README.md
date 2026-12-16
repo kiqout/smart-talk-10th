@@ -22,7 +22,9 @@ Den gesamten Projektordner auf das bestehende Git-Repository bzw. einen statisch
 - `styles.css` — Gestaltung und responsive Layouts
 - `script.js` — Menü, Galerie-Filter, Foto-Lightbox, stumme Video-Vorschauen und Vollbild-Player mit Ton
 - `assets/gallery/` — Bilder der Arbeiten und Porträts
-- `assets/video/` — drei Videos; Vorschauen laufen ohne Ton
+- `assets/video/` — vier Videos; Vorschauen laufen ohne Ton
+- `assets/zeitung-smart-talk-dezember-2026.pdf` — finale Jubiläumszeitung als PDF (8 Seiten)
+- `assets/zeitung-cover.webp` — Webvorschau der Zeitungstitelseite
 - `assets/chameleon.png` — neues Chamäleon im Hero und in der kleinen Seitenanimation
 - `gifts.html` — leitet ältere Links direkt zum Galerieabschnitt weiter
 

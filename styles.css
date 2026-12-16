@@ -719,3 +719,62 @@ h2 { font-family: var(--serif); font-size: clamp(42px, 5.3vw, 68px); line-height
   .hero-note { bottom: 18%; }
   .hero-bottom-label { font-size: 6px; letter-spacing: .1em; }
 }
+
+
+/* Jubiläumszeitung */
+.archive-newspaper {
+  padding-top: 92px;
+  padding-bottom: 104px;
+  background: linear-gradient(180deg, rgba(8,24,15,.98), rgba(13,37,22,.92));
+  border-bottom: 1px solid rgba(240,242,221,.07);
+}
+.newspaper-layout {
+  max-width: 1040px;
+  margin: 54px auto 0;
+  display: grid;
+  grid-template-columns: minmax(220px, .62fr) minmax(0, 1.38fr);
+  gap: clamp(34px, 7vw, 92px);
+  align-items: center;
+}
+.newspaper-cover-link {
+  position: relative;
+  display: block;
+  width: min(100%, 330px);
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid rgba(232,239,216,.19);
+  background: rgba(238,242,222,.055);
+  box-shadow: 0 25px 60px rgba(0,0,0,.32);
+  transition: transform .3s ease, border-color .3s ease;
+}
+.newspaper-cover-link:hover { transform: translateY(-5px) rotate(-.5deg); border-color: rgba(237,155,50,.58); }
+.newspaper-cover-link img { display: block; width: 100%; height: auto; }
+.newspaper-cover-link > span {
+  display: block;
+  padding: 12px 6px 3px;
+  color: #eeb76f;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-align: center;
+}
+.newspaper-copy { max-width: 620px; }
+.newspaper-copy h2 { margin: 13px 0 18px; font-size: clamp(42px, 5.2vw, 66px); }
+.newspaper-copy > p:not(.mini-label) { max-width: 550px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.95; }
+.newspaper-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+.newspaper-button { display: inline-flex; align-items: center; gap: 13px; padding: 13px 17px; border: 1px solid rgba(237,155,50,.58); color: #f0d19e; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.newspaper-button span { color: var(--orange); font-size: 15px; }
+.newspaper-button:hover { background: rgba(237,155,50,.13); border-color: var(--orange); }
+.newspaper-button-primary { background: rgba(237,155,50,.09); }
+.newspaper-button-secondary { border-color: rgba(232,239,216,.2); color: rgba(244,241,231,.78); }
+.newspaper-button-secondary span { color: var(--leaf-light); }
+@media (max-width: 680px) {
+  .archive-newspaper { padding-top: 70px; padding-bottom: 82px; }
+  .newspaper-layout { grid-template-columns: 1fr; gap: 34px; margin-top: 38px; }
+  .newspaper-cover-link { width: min(72%, 270px); }
+  .newspaper-copy { text-align: center; }
+  .newspaper-copy h2 { font-size: clamp(38px, 11vw, 54px); }
+  .newspaper-copy > p:not(.mini-label) { font-size: 11px; }
+  .newspaper-actions { justify-content: center; }
+  .newspaper-button { justify-content: center; }
+}
