@@ -21,8 +21,8 @@ Den gesamten Projektordner auf das bestehende Git-Repository bzw. einen statisch
 - `index.html` — Jubiläums-Startseite, Galerie und Porträts in einer Seite
 - `styles.css` — Gestaltung und responsive Layouts
 - `script.js` — Menü, Galerie-Filter, Foto-Lightbox, stumme Video-Vorschauen und Vollbild-Player mit Ton
-- `assets/gallery/` — Bilder der Arbeiten und Porträts
-- `assets/video/` — vier Videos; Vorschauen laufen ohne Ton
+- `assets/gallery/` — Bilder der Arbeiten und Porträts, einschliesslich des Chamäleon-Gemäldes von Nina Shvidchenko
+- `assets/video/` — fünf Videos; Vorschauen laufen ohne Ton, einschliesslich des Malprozess-Videos von Nina Shvidchenko
 - `assets/zeitung-smart-talk-dezember-2026.pdf` — finale Jubiläumszeitung als PDF (8 Seiten)
 - `assets/zeitung-cover.webp` — Webvorschau der Zeitungstitelseite
 - `assets/chameleon.png` — neues Chamäleon im Hero und in der kleinen Seitenanimation
